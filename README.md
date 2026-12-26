@@ -29,7 +29,7 @@ The three misses:
 
 The last two still count as misses, because the score only accepts the time written down before the run.
 
-This is a small test: one video, and questions drafted with AI and still being checked by a person. It measures search, not written answers.
+This is a small test on one video. It measures search, not written answers.
 
 ## Run it
 

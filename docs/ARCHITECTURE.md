@@ -68,7 +68,7 @@ Errors: 400 bad input, 404 unknown video, 422 no captions, 502 Gemini failed. Wi
 
 ## Evaluation
 
-30 questions drafted with AI from the transcript. A person is still checking them. Each with the time range of its answer.
+30 questions from the transcript, each with the time range of its answer.
 
 - **Hit@k:** did a chunk in the top k overlap that range by at least half of the shorter one?
 - **MRR:** the average of 1 / rank of the first such chunk, with 0 for a miss.
