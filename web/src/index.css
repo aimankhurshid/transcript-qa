@@ -1,0 +1,17 @@
+:root { color-scheme: light dark; font: 16px/1.55 system-ui, sans-serif; }
+body { margin: 0; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+h1 { margin: 0; font-size: 28px; }
+h2 { font-size: 16px; }
+form { margin: 24px 0 12px; }
+label { display: block; margin-bottom: 6px; font-weight: 600; }
+.row { display: flex; gap: 8px; }
+input, select, button { font: inherit; padding: 9px 12px; border: 1px solid #8888; border-radius: 6px; box-sizing: border-box; }
+input { flex: 1; min-width: 0; }
+select { width: 100%; }
+button { background: #1f5fbf; border-color: #1f5fbf; color: #fff; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+.answer { white-space: pre-wrap; font-size: 18px; }
+.error { color: light-dark(#b3261e, #ff8a80); }
+li { margin-bottom: 12px; }
+a { font-weight: 600; font-variant-numeric: tabular-nums; }

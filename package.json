@@ -1,0 +1,13 @@
+{
+  "name": "transcript-qa",
+  "private": true,
+  "scripts": {
+    "db:start": "scripts/db.sh start",
+    "db:stop": "scripts/db.sh stop",
+    "db:migrate": "npm --prefix api run migrate",
+    "api": "npm --prefix api run start:dev",
+    "web": "npm --prefix web run dev",
+    "test": "npm --prefix api test",
+    "eval": "npm --prefix api run eval"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.pgdata/
+.models/
+data/*
+!data/.gitkeep
+eval/results/
+coverage/
+.DS_Store

@@ -1,0 +1,185 @@
+{
+  "youtubeId": "wjZofJX0v4M",
+  "questions": [
+    {
+      "question": "Why is the P in GPT there?",
+      "startSec": 5,
+      "endSec": 18,
+      "expectedAnswer": "Pretrained: the model already learned from a huge amount of data and can be fine-tuned further"
+    },
+    {
+      "question": "What job was the first transformer from Google built to do?",
+      "startSec": 73,
+      "endSec": 82,
+      "expectedAnswer": "Translate text from one language to another (2017)"
+    },
+    {
+      "question": "How can a model that only guesses the next word end up writing a whole story?",
+      "startSec": 110,
+      "endSec": 132,
+      "expectedAnswer": "Sample from its prediction, add that to the text, and repeat"
+    },
+    {
+      "question": "What small pieces does the model cut its input into?",
+      "startSec": 199,
+      "endSec": 217,
+      "expectedAnswer": "Tokens: words, parts of words or common character combinations (patches for images, small chunks for sound)"
+    },
+    {
+      "question": "Which part of the network lets words influence each other's meaning?",
+      "startSec": 233,
+      "endSec": 264,
+      "expectedAnswer": "The attention block"
+    },
+    {
+      "question": "In which step is each vector handled on its own, with no exchange between them?",
+      "startSec": 268,
+      "endSec": 293,
+      "expectedAnswer": "The multi-layer perceptron, also called the feed-forward layer"
+    },
+    {
+      "question": "How do you make a plain text predictor behave like a helpful assistant?",
+      "startSec": 362,
+      "endSec": 388,
+      "expectedAnswer": "Start with a system prompt that sets up a helpful assistant, add the user's message, and let it predict the reply (plus an extra training step)"
+    },
+    {
+      "question": "How is machine learning different from writing the rules in code yourself?",
+      "startSec": 471,
+      "endSec": 499,
+      "expectedAnswer": "You set up tunable parameters and use examples to adjust them, instead of coding the procedure"
+    },
+    {
+      "question": "What simple example with house prices is used, and how many parameters does it have?",
+      "startSec": 499,
+      "endSec": 528,
+      "expectedAnswer": "Linear regression, with two: slope and y-intercept"
+    },
+    {
+      "question": "How many parameters are in GPT-3?",
+      "startSec": 528,
+      "endSec": 537,
+      "expectedAnswer": "175 billion"
+    },
+    {
+      "question": "Which algorithm is used to train all deep learning models?",
+      "startSec": 553,
+      "endSec": 563,
+      "expectedAnswer": "Backpropagation"
+    },
+    {
+      "question": "What is the word for an array of numbers with many dimensions?",
+      "startSec": 580,
+      "endSec": 596,
+      "expectedAnswer": "Tensor"
+    },
+    {
+      "question": "Why do people call the parameters weights?",
+      "startSec": 616,
+      "endSec": 632,
+      "expectedAnswer": "They only touch the data through weighted sums"
+    },
+    {
+      "question": "Into roughly how many matrices are GPT-3's parameters split, and how many types are there?",
+      "startSec": 666,
+      "endSec": 682,
+      "expectedAnswer": "Just under 28,000 matrices, in 8 categories"
+    },
+    {
+      "question": "What is the difference between a model's weights and the data it processes?",
+      "startSec": 718,
+      "endSec": 745,
+      "expectedAnswer": "Weights are learned in training and decide behaviour; the data is just the input for one run"
+    },
+    {
+      "question": "What does each column of the first matrix stand for?",
+      "startSec": 772,
+      "endSec": 795,
+      "expectedAnswer": "One word (token) in the vocabulary: the column is the vector that word turns into"
+    },
+    {
+      "question": "How long is the vector for one word in GPT-3?",
+      "startSec": 829,
+      "endSec": 836,
+      "expectedAnswer": "12,288 dimensions"
+    },
+    {
+      "question": "How could you find the word for a female ruler using only vector arithmetic?",
+      "startSec": 898,
+      "endSec": 928,
+      "expectedAnswer": "Take king, add (woman minus man), and look for the closest embedding: roughly queen"
+    },
+    {
+      "question": "Which food do you get when you move sushi from Japan to Germany?",
+      "startSec": 975,
+      "endSec": 987,
+      "expectedAnswer": "Bratwurst"
+    },
+    {
+      "question": "What does it mean when the dot product of two vectors is zero?",
+      "startSec": 1012,
+      "endSec": 1025,
+      "expectedAnswer": "They are perpendicular"
+    },
+    {
+      "question": "How was the idea of a plural direction tested?",
+      "startSec": 1025,
+      "endSec": 1070,
+      "expectedAnswer": "Dot product of (cats minus cat) with singular and plural nouns: plurals scored higher"
+    },
+    {
+      "question": "How many different tokens does GPT-3 know?",
+      "startSec": 1074,
+      "endSec": 1088,
+      "expectedAnswer": "50,257"
+    },
+    {
+      "question": "How many weights does the embedding matrix hold?",
+      "startSec": 1088,
+      "endSec": 1100,
+      "expectedAnswer": "About 617 million"
+    },
+    {
+      "question": "Why did early chatbots forget what you said earlier in a long chat?",
+      "startSec": 1187,
+      "endSec": 1223,
+      "expectedAnswer": "The context size is fixed (2048 for GPT-3), so only that much text is used"
+    },
+    {
+      "question": "In the Harry Potter example, which name should the model predict?",
+      "startSec": 1235,
+      "endSec": 1257,
+      "expectedAnswer": "Snape"
+    },
+    {
+      "question": "Why does training use every vector in the last layer and not only the final one?",
+      "startSec": 1275,
+      "endSec": 1300,
+      "expectedAnswer": "It is more efficient: each one predicts what comes right after it"
+    },
+    {
+      "question": "What does the matrix at the very end of the network do?",
+      "startSec": 1257,
+      "endSec": 1326,
+      "expectedAnswer": "The unembedding matrix turns the last vector into one value per token in the vocabulary"
+    },
+    {
+      "question": "How do you turn any list of numbers into probabilities?",
+      "startSec": 1380,
+      "endSec": 1410,
+      "expectedAnswer": "Softmax: raise e to each number, then divide by the sum"
+    },
+    {
+      "question": "What happens to the story when the randomness setting is zero, and when it is high?",
+      "startSec": 1477,
+      "endSec": 1506,
+      "expectedAnswer": "Zero: always the most predictable word, a trite story. High: more original but turns into nonsense"
+    },
+    {
+      "question": "What are the raw scores called before they become probabilities?",
+      "startSec": 1533,
+      "endSec": 1563,
+      "expectedAnswer": "Logits"
+    }
+  ]
+}
