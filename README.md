@@ -4,7 +4,7 @@ Search a long YouTube video by meaning. Ask a question and get the closest momen
 
 ![Search results with links to the moments in the video](docs/screenshot.png)
 
-**Stack:** NestJS, React, TypeScript, PostgreSQL + pgvector, and a local embedding model (all-MiniLM-L6-v2). Built with AI coding tools.
+**Stack:** NestJS, React, TypeScript, PostgreSQL + pgvector, and a local embedding model (all-MiniLM-L6-v2).
 
 **Status:** search works and is measured below. Written answers through Gemini are optional: the code is there, but it has only been tested with fake replies, never with the real model. Without a key the app shows the search results.
 
